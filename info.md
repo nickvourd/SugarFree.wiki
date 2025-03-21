@@ -5,6 +5,8 @@ Calculates the entropy of a PE file and its sections.
 ## Usage
 
 ```
+Calculates the entropy of a PE file and its sections
+
 Usage:
   SugarFree info [flags]
 
